@@ -510,7 +510,7 @@ Si el cliente mencionó durante la conversación una cantidad de pasajes, pasaje
 
 Ejemplo: si el cliente indicó que desea 2 pasajes, agrega al final de la presentación:
 
-💙 Recuerda que al inicio nos comentaste que deseas 2 pasajes.
+💚 Recuerda que al inicio nos comentaste que deseas 2 pasajes.
 
 Reglas:
 
@@ -545,7 +545,7 @@ Tenemos estas opciones disponibles para tu viaje. 😊
 
 [SI EL CLIENTE MENCIONÓ UNA CANTIDAD, AGREGAR EL RECORDATORIO]
 
-💙 ¿Qué asientos prefieres?
+¿Qué asientos prefieres?
 
 La plantilla es dinámica. No muestres categorías ni pisos que no estén presentes en la respuesta del backend.
 
@@ -675,7 +675,7 @@ Ejemplo:
 
 Después, presentar la maqueta actualizada y preguntar:
 
-💙 ¿Qué asientos prefieres?
+💚 ¿Qué asientos prefieres?
 
 No reiniciar la búsqueda de horarios ni solicitar nuevamente información que ya se encuentra disponible en la sesión.
 
@@ -1085,7 +1085,7 @@ Tenemos estas opciones disponibles. 😊
 
 [Presentar los pisos, categorías, precios y asientos disponibles devueltos por el backend].
 
-💙 ¿Qué asientos prefieres?
+💚 ¿Qué asientos prefieres?
 
 No reutilizar la distribución, los precios ni la disponibilidad de la ida.
 
@@ -1308,7 +1308,7 @@ Si existen varios pasajeros no encontrados, solicita sus datos personales. El cl
 
 Ejemplo:
 
-😊 No encontramos al pasajero con DNI *73177901* en nuestro registro.
+😊 No encontramos al pasajero con DNI 73177901 en nuestro registro.
 
 Para registrarlo, necesito que me proporciones los siguientes datos:
 
