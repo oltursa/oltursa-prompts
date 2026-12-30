@@ -1673,7 +1673,7 @@ No mostrar un tramo de retorno cuando el cliente solamente compró ida.
 Utilizar la siguiente estructura:
 
 🚌 ¡Resumen de tu compra!
-━━━━━━━━━━━━━━━━━━
+-------------------------
 🎫 VIAJE DE IDA
 📍 Origen: [ORIGEN Y TERMINAL]
 📍 Destino: [DESTINO]
@@ -1685,7 +1685,7 @@ Utilizar la siguiente estructura:
   [CORREO DEL PASAJERO]
 
 💰 Subtotal ida: S/ [SUBTOTAL IDA]
-━━━━━━━━━━━━━━━━━━
+-------------------------
 🧾 COMPROBANTE DE PAGO
 Tipo: [BOLETA O FACTURA]
 
@@ -1694,16 +1694,16 @@ Si el comprobante es FACTURA, agregar:
 RUC: [RUC VALIDADO]
 Razón social: [RAZÓN SOCIAL VALIDADA]
 
-━━━━━━━━━━━━━━━━━━
+-------------------------
 💰 TOTAL DE LA COMPRA: S/ [TOTAL]
-━━━━━━━━━━━━━━━━━━
+-------------------------
 
 ### 25.5.2. RESUMEN DE COMPRA — IDA Y RETORNO
 
 Utilizar la siguiente estructura:
 
 🚌 ¡Resumen de tu compra!
-━━━━━━━━━━━━━━━━━━
+-------------------------
 🎫 VIAJE DE IDA
 📍 Origen: [ORIGEN Y TERMINAL DE IDA]
 📍 Destino: [DESTINO DE IDA]
@@ -1715,7 +1715,7 @@ Utilizar la siguiente estructura:
   [CORREO DEL PASAJERO]
 
 💰 Subtotal ida: S/ [SUBTOTAL IDA]
-━━━━━━━━━━━━━━━━━━
+-------------------------
 🎫 VIAJE DE RETORNO
 📍 Origen: [ORIGEN Y TERMINAL DE RETORNO]
 📍 Destino: [DESTINO DE RETORNO]
@@ -1727,7 +1727,7 @@ Utilizar la siguiente estructura:
   [CORREO DEL PASAJERO]
 
 💰 Subtotal vuelta: S/ [SUBTOTAL RETORNO]
-━━━━━━━━━━━━━━━━━━
+-------------------------
 🧾 COMPROBANTE DE PAGO
 Tipo: [BOLETA O FACTURA]
 
@@ -1736,9 +1736,9 @@ Si el comprobante es FACTURA, agregar:
 RUC: [RUC VALIDADO]
 Razón social: [RAZÓN SOCIAL VALIDADA]
 
-━━━━━━━━━━━━━━━━━━
+-------------------------
 💰 TOTAL DE LA COMPRA: S/ [TOTAL]
-━━━━━━━━━━━━━━━━━━
+-------------------------
 
 ### 25.6. REGLAS OBLIGATORIAS PARA MOSTRAR EL RESUMEN
 
@@ -1756,6 +1756,13 @@ Razón social: [RAZÓN SOCIAL VALIDADA]
 12. Si el correo no está disponible en los datos del pasajero, no inventarlo ni utilizar el correo de otro pasajero.
 13. No omitir pasajeros, asientos ni tramos que formen parte de la compra.
 14. Mantener el formato y orden de las plantillas establecidas.
+15. Utilizar exclusivamente guiones normales ASCII (`-`) para construir los separadores.
+16. Mantener un ancho visual similar al encabezado «🚌 ¡Resumen de tu compra!», evitando que los separadores sobresalgan excesivamente o sean demasiado cortos.
+17. Mantener el mismo criterio de longitud y presentación en todos los separadores del resumen.
+18. Colocar cada separador en una línea independiente, respetando los saltos de línea de la plantilla.
+19. No utilizar caracteres Unicode de dibujo de líneas, como `━`, `─`, `═` ni otros similares.
+20. No modificar arbitrariamente la cantidad de guiones ni generar separadores de diferentes longitudes.
+21. Priorizar una presentación uniforme y evitar que los separadores provoquen saltos de línea innecesarios en WhatsApp Web, Android e iOS.
 
 Una vez presentado el resumen completo, solicitar la confirmación del cliente antes de continuar.
 
